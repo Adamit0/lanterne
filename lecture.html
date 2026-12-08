@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Livres, BD et audio — Lanterne</title>
+  <meta name="description" content="Comment Jellyfin organise vos bibliothèques de lecture et d'audio sur Lanterne : EPUB, PDF, CBZ/CBR, livres audio M4B, musique FLAC et ALAC, avec arborescence recommandée.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-word">Lanterne</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pricing.html">Tarifs</a></li>
+          <li><a href="index.html#qualite">Qualité</a></li>
+          <li><a href="lecture.html" aria-current="page">Livres &amp; audio</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="pricing.html?plan=trial">Essai 24 h — 1 $</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ===================== Page head ===================== -->
+    <section class="section page-head">
+      <div class="container">
+        <h1>Livres, BD et audio</h1>
+        <p>Jellyfin ne sert pas seulement la vidéo. Vos ebooks, vos comics et vos livres audio vivent dans les mêmes bibliothèques, avec reprises de lecture et métadonnées.</p>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <!-- ===================== Organisation ===================== -->
+      <section class="section-block">
+        <div class="two-col">
+          <div class="prose">
+            <h2>Comment Jellyfin organise vos bibliothèques</h2>
+            <p>Vous créez des bibliothèques par type de média. Chacune pointe vers un dossier de votre instance, et Jellyfin en extrait les métadonnées.</p>
+            <ul>
+              <li><strong>Livres</strong> — EPUB et PDF, lus dans le lecteur web Jellyfin.</li>
+              <li><strong>BD et mangas</strong> — CBZ et CBR, parcourus page à page ou en double page.</li>
+              <li><strong>Livres audio</strong> — M4B et MP3, avec chapitres et reprise de position.</li>
+              <li><strong>Musique</strong> — FLAC et ALAC, lus sans perte.</li>
+            </ul>
+            <p>Chaque profil garde sa propre progression : vous reprenez un livre ou un chapitre là où vous l'avez laissé, sur n'importe quel appareil.</p>
+          </div>
+          <div class="prose">
+            <h3>Lecture</h3>
+            <p>EPUB : texte recomposable, police et taille réglables. PDF : mise en page figée, idéale pour les beaux-livres et les documents. Les BD restent des images d'origine, sans recompression.</p>
+            <h3>Audio</h3>
+            <p>Les livres audio en M4B conservent leurs chapitres et la position de reprise. La musique en FLAC ou ALAC est restituée sans perte, à la résolution de votre fichier.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Music bitrate + table ===================== -->
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Le débit, en musique</h2>
+          <p>Comme pour la vidéo, un fichier sans perte se distingue d'un flux compressé. Le graphique est à l'échelle, en kb/s.</p>
+        </div>
+        <div class="two-col">
+          <figure class="bitrate" aria-label="Débit audio comparé, en kb/s">
+            <p class="visually-hidden">Débit audio : streaming 320 kb/s ; CD FLAC 900 kb/s ; FLAC haute résolution 3000 kb/s.</p>
+            <div class="bitrate-row">
+              <div class="bitrate-label"><span>Streaming AAC/Ogg</span></div>
+              <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--cool" style="--v: 320; --max: 3500; --i: 0"></span></div>
+              <div class="bitrate-value mono">320 kb/s</div>
+            </div>
+            <div class="bitrate-row">
+              <div class="bitrate-label"><span>CD en FLAC 16 bits / 44,1 kHz</span></div>
+              <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--lamp" style="--v: 900; --max: 3500; --i: 1"></span></div>
+              <div class="bitrate-value mono">≈ 900 kb/s</div>
+            </div>
+            <div class="bitrate-row">
+              <div class="bitrate-label"><span>FLAC 24 bits / 96 kHz</span></div>
+              <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--lamp" style="--v: 3000; --max: 3500; --i: 2"></span></div>
+              <div class="bitrate-value mono">≈ 3 000 kb/s</div>
+            </div>
+            <figcaption class="bitrate-caption">Valeurs indicatives ; le débit réel varie selon le titre, l'encodage et la plateforme.</figcaption>
+          </figure>
+
+          <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-music-lecture">
+            <table class="data">
+              <caption id="cap-music-lecture">Musique — compression avec et sans perte</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Caractéristique</th>
+                  <th scope="col" class="is-cool">Streaming AAC/Ogg (typ.)</th>
+                  <th scope="col" class="is-lamp">CD en FLAC 16 bits / 44,1 kHz</th>
+                  <th scope="col" class="is-lamp">FLAC 24 bits / 96 kHz</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Débit</th>
+                  <td class="mono">256–320 kb/s</td>
+                  <td class="mono">≈ 700–1 000 kb/s (PCM 1 411 kb/s)</td>
+                  <td class="mono cell-strong">≈ 2 500–3 500 kb/s</td>
+                </tr>
+                <tr>
+                  <th scope="row">Compression</th>
+                  <td>avec perte</td>
+                  <td>sans perte</td>
+                  <td class="cell-strong">sans perte</td>
+                </tr>
+                <tr>
+                  <th scope="row">Plage dynamique</th>
+                  <td>≈ 96 dB (selon source)</td>
+                  <td>96 dB</td>
+                  <td class="cell-strong">144 dB théoriques</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Audiobooks ===================== -->
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Livres audio</h2>
+          <p>Chapitres, reprise de lecture et poids : pourquoi le M4B est le format à privilégier.</p>
+        </div>
+        <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-audiobook-lecture">
+          <table class="data">
+            <caption id="cap-audiobook-lecture">Livres audio — chapitres, reprise et poids pour 10 h d'écoute</caption>
+            <thead>
+              <tr>
+                <th scope="col">Caractéristique</th>
+                <th scope="col" class="is-cool">MP3 64 kb/s mono (typ.)</th>
+                <th scope="col" class="is-lamp">M4B AAC 128 kb/s</th>
+                <th scope="col" class="is-lamp">M4B ALAC (sans perte)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Chapitres</th>
+                <td>non</td>
+                <td>oui</td>
+                <td class="cell-strong">oui</td>
+              </tr>
+              <tr>
+                <th scope="row">Reprise de lecture</th>
+                <td>selon le lecteur</td>
+                <td>oui</td>
+                <td class="cell-strong">oui</td>
+              </tr>
+              <tr>
+                <th scope="row">Taille pour 10 h</th>
+                <td class="mono">≈ 280 Mo</td>
+                <td class="mono">≈ 560 Mo</td>
+                <td class="mono cell-strong">≈ 2–3 Go</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== Reading ===================== -->
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Lecture</h2>
+          <p>Le format d'origine se lit tel quel. À l'inverse, les images web recompressées abîment trames et aplats.</p>
+        </div>
+        <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-lecture-lecture">
+          <table class="data">
+            <caption id="cap-lecture-lecture">Lecture — formats et rendu</caption>
+            <thead>
+              <tr>
+                <th scope="col">Format</th>
+                <th scope="col">Caractéristiques</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="cell-strong">EPUB</th>
+                <td>Texte recomposable, police et taille réglables, 1–5 Mo, lecteur web Jellyfin.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="cell-strong">PDF</th>
+                <td>Mise en page figée, adaptée aux beaux-livres et aux documents.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="cell-strong">CBZ / CBR</th>
+                <td>Archive des images d'origine PNG/JPEG sans recompression, 50–300 Mo par volume, lecture page à page ou double page.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="is-cool">Images web recompressées</th>
+                <td>JPEG/WebP à qualité réduite, 10–40 Mo, artefacts sur trames et aplats.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== Folder structure ===================== -->
+      <section class="section-block">
+        <div class="two-col">
+          <div class="prose">
+            <h2>Arborescence recommandée</h2>
+            <p>Un dossier par type de bibliothèque, puis l'auteur, la série ou l'album. Cette structure aide Jellyfin à regrouper les œuvres et à récupérer les bonnes métadonnées.</p>
+            <p>Les noms de fichiers servent d'indice : titre, tome et auteur. Restez régulier d'un fichier à l'autre.</p>
+          </div>
+          <pre class="folder-tree" aria-label="Arborescence de dossiers recommandée">Livres/
+├── Victor Hugo/
+│   └── Les Misérables.epub
+└── Jules Verne/
+    └── Vingt mille lieues sous les mers.epub
+
+Livres audio/
+└── Jules Verne/
+    └── Le Tour du monde en quatre-vingts jours/
+        └── Le Tour du monde en quatre-vingts jours.m4b
+
+BD/
+└── Winsor McCay/
+    └── Little Nemo in Slumberland T01.cbz
+
+Musique/
+└── Artiste/
+    └── Album/
+        ├── 01 - Titre.flac
+        └── 02 - Titre.flac</pre>
+        </div>
+      </section>
+
+      <!-- ===================== Indexation ===================== -->
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Indexation</h2>
+        </div>
+        <div class="prose">
+          <p>Les bibliothèques sont scannées automatiquement : Jellyfin détecte les nouveaux fichiers et récupère les métadonnées (titres, auteurs, couvertures, chapitres) sans que vous ayez à les saisir. Un scan manuel reste possible après un import volumineux.</p>
+          <p>L'organisation est pensée pour les collections personnelles importantes, avec des dossiers stables et des noms de fichiers cohérents. Aucune limite chiffrée de catalogue n'est annoncée : votre bibliothèque, ce sont vos fichiers.</p>
+        </div>
+      </section>
+
+      <!-- ===================== Free works ===================== -->
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Où trouver des œuvres libres</h2>
+          <p>Des sources de contenus du domaine public ou sous licence libre, à vérifier selon votre pays avant de les héberger.</p>
+        </div>
+        <div class="prose">
+          <ul>
+            <li><a href="https://www.gutenberg.org/" target="_blank" rel="noopener">Project Gutenberg</a> — livres du domaine public en EPUB et texte.</li>
+            <li><a href="https://standardebooks.org/" target="_blank" rel="noopener">Standard Ebooks</a> — classiques du domaine public, éditions soignées.</li>
+            <li><a href="https://librivox.org/" target="_blank" rel="noopener">LibriVox</a> — livres audio lus par des bénévoles, domaine public.</li>
+            <li><a href="https://gallica.bnf.fr/" target="_blank" rel="noopener">Gallica (BnF)</a> — collections numérisées de la Bibliothèque nationale de France.</li>
+            <li><a href="https://freemusicarchive.org/" target="_blank" rel="noopener">Free Music Archive</a> — musique sous licences libres.</li>
+            <li><a href="https://archive.org/" target="_blank" rel="noopener">Internet Archive</a> — collections du domaine public (textes, audio, images).</li>
+          </ul>
+          <p>Le statut de domaine public varie selon le pays. Vérifiez les droits avant d'importer, et rappelez-vous que Lanterne ne fournit aucun contenu.</p>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ===================== Closing CTA ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Vos livres et votre musique, sur tous vos écrans.</h2>
+          <p>Créez vos bibliothèques de lecture et d'audio sur une instance Jellyfin privée. Essai de 24 h pour 1 $.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="pricing.html?plan=trial">Essayer 24 h pour 1 $</a>
+            <a class="btn btn-secondary" href="pricing.html">Voir les tarifs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-word">Lanterne</span>
+          </a>
+          <p>Hébergement Jellyfin privé. Votre bibliothèque, vos fichiers, votre instance.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Navigation</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pricing.html">Tarifs</a></li>
+            <li><a href="index.html#qualite">Qualité</a></li>
+            <li><a href="lecture.html">Livres &amp; audio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Légal</h2>
+          <ul>
+            <li><a href="legal.html#mentions">Mentions légales</a></li>
+            <li><a href="legal.html#cgu">CGU</a></li>
+            <li><a href="legal.html#remboursement">Remboursement</a></li>
+            <li><a href="legal.html#confidentialite">Confidentialité</a></li>
+            <li><a href="mailto:abuse@lanterne.example">abuse@lanterne.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Maquette fonctionnelle — textes juridiques et données d'infrastructure à personnaliser et faire valider.</span>
+        <span>© <span data-year>2026</span> Lanterne</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

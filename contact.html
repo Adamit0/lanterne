@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Lanterne</title>
+  <meta name="description" content="Contactez Lanterne : question avant achat, support technique, facturation ou signalement d'abus. Formulaire et adresses directes support@ et abuse@lanterne.example.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-word">Lanterne</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pricing.html">Tarifs</a></li>
+          <li><a href="index.html#qualite">Qualité</a></li>
+          <li><a href="lecture.html">Livres &amp; audio</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="pricing.html?plan=trial">Essai 24 h — 1 $</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ===================== Page head ===================== -->
+    <section class="section page-head">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>Question avant achat, support technique, facturation ou signalement d'abus : écrivez-nous. Plus de détails dans la <a href="faq.html">FAQ</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="contact-layout">
+
+          <div>
+            <form class="contact-form" data-contact-form novalidate>
+              <div class="field">
+                <label for="contact-name">Nom</label>
+                <input class="input" id="contact-name" name="name" type="text" required autocomplete="name" data-validate="name" aria-describedby="contact-name-error">
+                <p class="field-error" id="contact-name-error" data-error-for="name">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Indiquez votre nom.</span>
+                </p>
+              </div>
+
+              <div class="field">
+                <label for="contact-email">Adresse e-mail</label>
+                <input class="input" id="contact-email" name="email" type="email" required autocomplete="email" data-validate="email" aria-describedby="contact-email-error">
+                <p class="field-error" id="contact-email-error" data-error-for="email">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Indiquez une adresse e-mail valide.</span>
+                </p>
+              </div>
+
+              <div class="field">
+                <label for="contact-subject">Sujet</label>
+                <select class="input" id="contact-subject" name="subject" required data-validate="subject" aria-describedby="contact-subject-error">
+                  <option value="">Choisir un sujet…</option>
+                  <option value="pre-achat">Question avant achat</option>
+                  <option value="support">Support technique</option>
+                  <option value="facturation">Facturation</option>
+                  <option value="abus">Signalement abus</option>
+                </select>
+                <p class="field-error" id="contact-subject-error" data-error-for="subject">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Choisissez un sujet.</span>
+                </p>
+              </div>
+
+              <div class="field">
+                <label for="contact-message">Message</label>
+                <textarea class="input" id="contact-message" name="message" rows="6" required minlength="20" data-validate="message" aria-describedby="contact-message-hint contact-message-error"></textarea>
+                <p class="hint" id="contact-message-hint">20 caractères minimum.</p>
+                <p class="field-error" id="contact-message-error" data-error-for="message">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Votre message doit contenir au moins 20 caractères.</span>
+                </p>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Envoyer le message</button>
+                <p class="dialog-note">Démonstration : aucun message n'est réellement envoyé.</p>
+              </div>
+            </form>
+
+            <div class="form-success" data-contact-success role="status">
+              <strong>Message envoyé (simulation).</strong>
+              <p>Merci, votre message a bien été pris en compte dans cette maquette. Aucun envoi réseau n'a eu lieu.</p>
+              <button class="btn btn-secondary" type="button" data-contact-reset>Envoyer un autre message</button>
+            </div>
+          </div>
+
+          <aside class="contact-aside">
+            <div class="contact-address">
+              <h2>Support</h2>
+              <p>Questions avant achat, technique ou facturation.</p>
+              <a class="mono" href="mailto:support@lanterne.example">support@lanterne.example</a>
+            </div>
+            <div class="contact-address">
+              <h2>Signalement d'abus</h2>
+              <p>Contenu illicite ou atteinte aux droits. Précisez le sous-domaine concerné et les éléments justificatifs.</p>
+              <a class="mono" href="mailto:abuse@lanterne.example">abuse@lanterne.example</a>
+            </div>
+            <div class="contact-address">
+              <h2>Avant d'écrire</h2>
+              <p>Consultez la <a href="faq.html">FAQ</a> et les <a href="legal.html#cgu">conditions d'utilisation</a> : la réponse y figure souvent déjà.</p>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-word">Lanterne</span>
+          </a>
+          <p>Hébergement Jellyfin privé. Votre bibliothèque, vos fichiers, votre instance.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Navigation</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pricing.html">Tarifs</a></li>
+            <li><a href="index.html#qualite">Qualité</a></li>
+            <li><a href="lecture.html">Livres &amp; audio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Légal</h2>
+          <ul>
+            <li><a href="legal.html#mentions">Mentions légales</a></li>
+            <li><a href="legal.html#cgu">CGU</a></li>
+            <li><a href="legal.html#remboursement">Remboursement</a></li>
+            <li><a href="legal.html#confidentialite">Confidentialité</a></li>
+            <li><a href="mailto:abuse@lanterne.example">abuse@lanterne.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Maquette fonctionnelle — textes juridiques et données d'infrastructure à personnaliser et faire valider.</span>
+        <span>© <span data-year>2026</span> Lanterne</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

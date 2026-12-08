@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ — Lanterne</title>
+  <meta name="description" content="Questions techniques sur Lanterne : Direct Play, transcodage GPU, 4K HDR et Dolby Vision, TrueHD Atmos, import de fichiers, stockage, confidentialité, paiement et remboursement.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-word">Lanterne</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pricing.html">Tarifs</a></li>
+          <li><a href="index.html#qualite">Qualité</a></li>
+          <li><a href="lecture.html">Livres &amp; audio</a></li>
+          <li><a href="faq.html" aria-current="page">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="pricing.html?plan=trial">Essai 24 h — 1 $</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ===================== Page head ===================== -->
+    <section class="section page-head">
+      <div class="container">
+        <h1>Questions fréquentes</h1>
+        <p>Tout ce qu'il faut savoir sur le service, la lecture, les fichiers et le compte. Une question absente ? <a href="contact.html">Écrivez-nous</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+
+        <!-- ===================== Service ===================== -->
+        <div class="faq-group">
+          <h2>Service</h2>
+          <div class="faq">
+            <details class="faq-item">
+              <summary>Qu'est-ce que Lanterne exactement ?</summary>
+              <div class="faq-body">
+                <p>Lanterne loue une instance Jellyfin privée et isolée : stockage, transcodage GPU et diffusion. L'instance est livrée vide. Vous importez vos propres fichiers et Lanterne ne vend que l'hébergement — aucun catalogue n'est fourni.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Combien de flux et de profils ai-je ?</summary>
+              <div class="faq-body">
+                <p>5 flux simultanés et jusqu'à 5 profils utilisateurs configurables. Le partage public de l'instance au-delà de ces profils du foyer n'est pas autorisé.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Que se passe-t-il après l'essai de 24 h ?</summary>
+              <div class="faq-body">
+                <p>Dans cette maquette, l'essai ne se renouvelle pas automatiquement et ne se convertit pas tout seul en formule payante. Vous choisissez une durée de 1, 3 ou 12 mois pour prolonger l'instance, ou vous la laissez expirer.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <!-- ===================== Lecture et qualité ===================== -->
+        <div class="faq-group">
+          <h2>Lecture et qualité</h2>
+          <div class="faq">
+            <details class="faq-item">
+              <summary>Qu'est-ce que le Direct Play ?</summary>
+              <div class="faq-body">
+                <p>Le Direct Play envoie votre fichier tel quel à l'appareil, sans réencodage. L'image, la colorimétrie et l'audio restent identiques à votre master. C'est la situation idéale quand le lecteur est compatible avec le format.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Quand le GPU transcode-t-il ?</summary>
+              <div class="faq-body">
+                <p>Le transcodage intervient dans deux cas : l'appareil ne décode pas le format ou le profil vidéo (incompatibilité), ou la connexion est trop faible pour le débit d'origine. Le GPU réencode alors à la volée pour rendre la lecture possible.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Pourquoi 2 transcodages seulement pour 5 flux ?</summary>
+              <div class="faq-body">
+                <p>Les 5 flux simultanés n'ont pas tous besoin d'être transcodés : la plupart se lisent en Direct Play. Le pool GPU partagé assure jusqu'à 2 transcodages HD simultanés, ce qui couvre les cas d'incompatibilité ou de réseau faible sans dégrader les autres lectures.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>La 4K HDR et le Dolby Vision fonctionnent sur quels appareils ?</summary>
+              <div class="faq-body">
+                <p>En Direct Play, si l'appareil et l'écran prennent en charge le format : de nombreuses TV récentes, les box Android TV / Google TV / Fire TV compatibles, l'Apple TV 4K et certains lecteurs Roku ou LG webOS. Le HDR10 et le Dolby Vision dépendent du couple lecteur-écran et du profil du fichier.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>De quoi ai-je besoin pour le TrueHD Atmos ?</summary>
+              <div class="faq-body">
+                <p>Le Dolby TrueHD Atmos sans perte nécessite un passthrough compatible : un récepteur ou une barre de son raccordé en HDMI qui décode le format. Sans cet équipement, l'appareil peut lire une piste de substitution, et Jellyfin éventuellement transcoder l'audio.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Et sur une TV Samsung ?</summary>
+              <div class="faq-body">
+                <p>L'application Jellyfin n'est pas officiellement disponible sur Tizen. La solution consiste à brancher une clé HDMI externe (par exemple une box Android TV, Google TV ou Fire TV) sur le téléviseur, puis à y installer un client Jellyfin.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <!-- ===================== Fichiers et stockage ===================== -->
+        <div class="faq-group">
+          <h2>Fichiers et stockage</h2>
+          <div class="faq">
+            <details class="faq-item">
+              <summary>Comment importer mes fichiers ?</summary>
+              <div class="faq-body">
+                <p>Trois méthodes : l'import depuis le navigateur, le transfert en SFTP, ou la synchronisation avec rclone / WebDAV. Une fois les fichiers en place, Jellyfin scanne les bibliothèques et récupère les métadonnées.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Combien de stockage ai-je ?</summary>
+              <div class="faq-body">
+                <p>Le stockage par instance est indiqué <span class="mono">[X To]</span> — usage raisonnable, à définir. Ce chiffre n'est pas encore fixé et n'est donc pas présenté comme définitif.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Qui peut voir mes fichiers ?</summary>
+              <div class="faq-body">
+                <p>Uniquement vos profils. Chaque instance est isolée : personne d'autre n'a accès à votre bibliothèque. Lanterne n'inspecte pas le contenu de vos fichiers, sauf obligation légale.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Fournissez-vous des contenus ?</summary>
+              <div class="faq-body">
+                <p>Non. L'instance est livrée vide, sans catalogue. Vous n'hébergez que des contenus dont vous détenez les droits ou qui sont libres de droits, et vous êtes seul responsable de ce que vous stockez.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Et les sauvegardes ?</summary>
+              <div class="faq-body">
+                <p>Conservez toujours votre propre copie de vos fichiers. La politique de sauvegarde côté Lanterne reste à définir et ne remplace pas votre copie personnelle.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <!-- ===================== Paiement et compte ===================== -->
+        <div class="faq-group">
+          <h2>Paiement et compte</h2>
+          <div class="faq">
+            <details class="faq-item">
+              <summary>Comment fonctionne le paiement ?</summary>
+              <div class="faq-body">
+                <p>Dans cette maquette, le paiement est simulé : aucune carte n'est demandée et aucun montant n'est prélevé. La version réelle redirigerait vers Stripe Checkout, avec les prix gérés côté serveur.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Puis-je être remboursé ?</summary>
+              <div class="faq-body">
+                <p>L'essai n'est pas remboursable une fois l'instance provisionnée. Les autres formules peuvent donner lieu à un remboursement au prorata en cas d'indisponibilité prolongée. Le <a href="legal.html#remboursement">détail des conditions</a> précise la procédure.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Que deviennent mes données à la fin ?</summary>
+              <div class="faq-body">
+                <p>À l'issue de la période, les données de l'instance sont destinées à être supprimées. Le délai de suppression reste à définir et sera précisé dans les conditions. Pensez à conserver votre propre copie avant l'échéance.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <p class="mt-2"><a class="link-arrow" href="contact.html">Poser une autre question
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-word">Lanterne</span>
+          </a>
+          <p>Hébergement Jellyfin privé. Votre bibliothèque, vos fichiers, votre instance.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Navigation</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pricing.html">Tarifs</a></li>
+            <li><a href="index.html#qualite">Qualité</a></li>
+            <li><a href="lecture.html">Livres &amp; audio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Légal</h2>
+          <ul>
+            <li><a href="legal.html#mentions">Mentions légales</a></li>
+            <li><a href="legal.html#cgu">CGU</a></li>
+            <li><a href="legal.html#remboursement">Remboursement</a></li>
+            <li><a href="legal.html#confidentialite">Confidentialité</a></li>
+            <li><a href="mailto:abuse@lanterne.example">abuse@lanterne.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Maquette fonctionnelle — textes juridiques et données d'infrastructure à personnaliser et faire valider.</span>
+        <span>© <span data-year>2026</span> Lanterne</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

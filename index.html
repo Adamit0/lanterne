@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanterne — vos fichiers, à leur débit d'origine</title>
+  <meta name="description" content="Lanterne héberge votre serveur Jellyfin privé : stockage, transcodage GPU et diffusion. Importez vos propres films, votre musique et vos livres, et lisez-les partout sans recompression.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-word">Lanterne</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="pricing.html">Tarifs</a></li>
+          <li><a href="index.html#qualite">Qualité</a></li>
+          <li><a href="lecture.html">Livres &amp; audio</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="pricing.html?plan=trial">Essai 24 h — 1 $</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ===================== Hero ===================== -->
+    <section class="section hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <h1>Vos fichiers, à leur débit d'origine.</h1>
+            <p class="hero-lead">Lanterne héberge votre serveur Jellyfin privé : stockage, transcodage GPU et diffusion. Vous importez vos propres films, votre musique et vos livres, et vous les lisez partout, sans recompression.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="pricing.html?plan=trial">Essayer 24 h pour 1 $</a>
+              <a class="btn btn-secondary" href="pricing.html">Voir les tarifs</a>
+            </div>
+          </div>
+
+          <aside class="signal" aria-label="Comparaison du débit entre un fichier original et un flux compressé">
+            <div class="signal-head">
+              <span class="signal-tag mono">Lecture Direct Play</span>
+              <span class="signal-tag mono">68 Mb/s</span>
+            </div>
+            <figure class="bitrate">
+              <p class="visually-hidden">Votre fichier se lit à 68 Mb/s en Direct Play ; un streaming compressé typique plafonne autour de 18 Mb/s.</p>
+              <div class="bitrate-row">
+                <div class="bitrate-label">
+                  <span>Votre fichier</span>
+                  <span class="bitrate-sub mono">Remux 4K · HEVC Main 10 · Dolby Vision · TrueHD Atmos 7.1</span>
+                </div>
+                <div class="bitrate-track">
+                  <span class="bitrate-fill bitrate-fill--lamp" style="--v: 68; --max: 80; --i: 0"></span>
+                </div>
+                <div class="bitrate-value mono">68 Mb/s</div>
+              </div>
+              <div class="bitrate-row">
+                <div class="bitrate-label">
+                  <span>Streaming compressé typique</span>
+                  <span class="bitrate-sub mono">4K · HEVC · DD+ Atmos avec perte</span>
+                </div>
+                <div class="bitrate-track">
+                  <span class="bitrate-fill bitrate-fill--cool" style="--v: 18; --max: 80; --i: 1"></span>
+                </div>
+                <div class="bitrate-value mono">18 Mb/s</div>
+              </div>
+              <figcaption class="bitrate-caption">Valeurs indicatives ; le débit réel varie selon le titre, l'encodage et la plateforme.</figcaption>
+            </figure>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Spec rule ===================== -->
+    <div class="container">
+      <div class="spec-rule">
+        <ul>
+          <li><strong>5</strong> flux simultanés</li>
+          <li><strong>2</strong> transcodages GPU HD</li>
+          <li><strong>5</strong> profils</li>
+          <li>instance prête en <strong>~1 min</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ===================== Demo library ===================== -->
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="section-head">
+          <h2>Votre bibliothèque, telle que vous la verrez.</h2>
+          <p>Une interface Jellyfin familière, remplie de vos fichiers. Filtrez et recherchez dans l'exemple ci-dessous.</p>
+        </div>
+
+        <div class="library" data-library>
+          <div class="library-top">
+            <span class="library-dot" aria-hidden="true"></span>
+            <span class="library-dot" aria-hidden="true"></span>
+            <span class="library-dot" aria-hidden="true"></span>
+            <span class="library-app mono">Jellyfin · Bibliothèque</span>
+          </div>
+          <div class="library-body">
+            <p class="library-note">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8h.01M11 12h1v4h1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <span>Exemple : bibliothèque personnelle d'un client, composée d'œuvres du domaine public.</span>
+            </p>
+
+            <div class="library-bar">
+              <label class="search">
+                <span class="visually-hidden">Rechercher un titre dans la bibliothèque</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <input type="search" id="library-search" placeholder="Rechercher un titre…" autocomplete="off">
+              </label>
+              <div class="chips" role="group" aria-label="Filtrer par format">
+                <button class="chip" type="button" data-filter="all" aria-pressed="true">Tous</button>
+                <button class="chip" type="button" data-filter="video" aria-pressed="false">Vidéo</button>
+                <button class="chip" type="button" data-filter="book" aria-pressed="false">Livres</button>
+                <button class="chip" type="button" data-filter="audio" aria-pressed="false">Audio</button>
+                <button class="chip" type="button" data-filter="bd" aria-pressed="false">BD</button>
+              </div>
+              <div class="library-meta">
+                <p class="library-count" role="status" aria-live="polite"><strong data-count>11</strong> éléments</p>
+              </div>
+            </div>
+
+            <ul class="tile-grid" data-tile-grid>
+              <li class="tile" data-category="video">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Film</span>
+                  <p class="tile-title">Le Voyage dans la Lune</p>
+                  <span class="tile-year mono">1902</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">REMUX 4K</span></div>
+              </li>
+              <li class="tile" data-category="video">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Film</span>
+                  <p class="tile-title">L'Arroseur arrosé</p>
+                  <span class="tile-year mono">1895</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">REMUX 4K</span></div>
+              </li>
+              <li class="tile" data-category="video">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Film</span>
+                  <p class="tile-title">Le Cabinet du docteur Caligari</p>
+                  <span class="tile-year mono">1920</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">REMUX 4K</span></div>
+              </li>
+              <li class="tile" data-category="video">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Film</span>
+                  <p class="tile-title">Nosferatu</p>
+                  <span class="tile-year mono">1922</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">REMUX 4K</span></div>
+              </li>
+              <li class="tile" data-category="book">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Livre</span>
+                  <p class="tile-title">Les Misérables</p>
+                  <span class="tile-year mono">Victor Hugo</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">EPUB</span></div>
+              </li>
+              <li class="tile" data-category="book">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Livre</span>
+                  <p class="tile-title">Vingt mille lieues sous les mers</p>
+                  <span class="tile-year mono">Jules Verne</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">EPUB</span></div>
+              </li>
+              <li class="tile" data-category="book">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Livre</span>
+                  <p class="tile-title">Madame Bovary</p>
+                  <span class="tile-year mono">Gustave Flaubert</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">EPUB</span></div>
+              </li>
+              <li class="tile" data-category="book">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Livre</span>
+                  <p class="tile-title">Le Comte de Monte-Cristo</p>
+                  <span class="tile-year mono">Alexandre Dumas</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">EPUB</span></div>
+              </li>
+              <li class="tile" data-category="audio">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Livre audio</span>
+                  <p class="tile-title">Le Tour du monde en quatre-vingts jours</p>
+                  <span class="tile-year mono">LibriVox</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">M4B</span></div>
+              </li>
+              <li class="tile tile--square" data-category="audio">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">Musique</span>
+                  <p class="tile-title">Enregistrements libres</p>
+                  <span class="tile-year mono">Musopen</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">FLAC</span></div>
+              </li>
+              <li class="tile" data-category="bd">
+                <div class="tile-cover">
+                  <span class="tile-kicker mono">BD</span>
+                  <p class="tile-title">Little Nemo in Slumberland</p>
+                  <span class="tile-year mono">Winsor McCay</span>
+                </div>
+                <div class="tile-footer"><span class="badge mono">CBZ</span></div>
+              </li>
+            </ul>
+
+            <p class="library-empty" data-library-empty hidden>Aucun élément ne correspond</p>
+
+            <p class="library-footnote">Démo illustrative. Statut domaine public à vérifier selon le pays. Lanterne ne fournit aucun contenu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Quality comparison ===================== -->
+    <section class="section" id="qualite">
+      <div class="container">
+        <div class="section-head">
+          <h2>Comparatif qualité</h2>
+        </div>
+        <div class="quality-intro">
+          <p><strong>Direct Play.</strong> Le fichier est envoyé tel quel, sans réencodage : l'image et le son restent ceux de votre master.</p>
+          <p><strong>Streaming compressé.</strong> La plateforme réencode pour économiser la bande passante. Les détails fins, le grain et l'audio objet sont altérés.</p>
+          <p><strong>Transcodage.</strong> La lecture passe par le GPU quand l'appareil ne décode pas le format (incompatibilité) ou quand la connexion est trop faible. Jusqu'à 2 transcodages HD simultanés sont pris en charge.</p>
+        </div>
+
+        <div class="tabs" data-tabs>
+          <div class="tablist" role="tablist" aria-label="Comparatif par médium">
+            <button class="tab" role="tab" type="button" id="tab-video" aria-selected="true" aria-controls="panel-video" tabindex="0">Vidéo</button>
+            <button class="tab" role="tab" type="button" id="tab-audio" aria-selected="false" aria-controls="panel-audio" tabindex="-1">Musique &amp; livres audio</button>
+            <button class="tab" role="tab" type="button" id="tab-lecture" aria-selected="false" aria-controls="panel-lecture" tabindex="-1">Lecture</button>
+          </div>
+
+          <!-- Vidéo panel -->
+          <div class="tabpanel" id="panel-video" role="tabpanel" aria-labelledby="tab-video" tabindex="0">
+            <figure class="bitrate" aria-label="Débit vidéo comparé, en Mb/s">
+              <p class="visually-hidden">Débit vidéo : 1080p compressé 6,5 Mb/s ; 4K compressé 18 Mb/s ; Remux 4K original 68 Mb/s.</p>
+              <div class="bitrate-row">
+                <div class="bitrate-label"><span>Streaming 1080p compressé</span></div>
+                <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--cool" style="--v: 6.5; --max: 80; --i: 0"></span></div>
+                <div class="bitrate-value mono">6,5 Mb/s</div>
+              </div>
+              <div class="bitrate-row">
+                <div class="bitrate-label"><span>Streaming 4K compressé</span></div>
+                <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--cool" style="--v: 18; --max: 80; --i: 1"></span></div>
+                <div class="bitrate-value mono">18 Mb/s</div>
+              </div>
+              <div class="bitrate-row">
+                <div class="bitrate-label"><span>Remux 4K — votre fichier en Direct Play</span></div>
+                <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--lamp" style="--v: 68; --max: 80; --i: 2"></span></div>
+                <div class="bitrate-value mono">68 Mb/s</div>
+              </div>
+              <figcaption class="bitrate-caption">Valeurs indicatives ; le débit réel varie selon le titre, l'encodage et la plateforme.</figcaption>
+            </figure>
+
+            <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-video">
+              <table class="data">
+                <caption id="cap-video">Vidéo — flux compressés comparés au Remux 4K en Direct Play</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Caractéristique</th>
+                    <th scope="col" class="is-cool">Streaming 1080p compressé (typ.)</th>
+                    <th scope="col" class="is-cool">Streaming 4K compressé (typ.)</th>
+                    <th scope="col" class="is-lamp">Remux 4K — votre fichier en Direct Play</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Résolution</th>
+                    <td class="mono">1920×1080</td>
+                    <td class="mono">3840×2160</td>
+                    <td class="mono cell-strong">3840×2160</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Débit vidéo</th>
+                    <td class="mono">5–8 Mb/s</td>
+                    <td class="mono">15–25 Mb/s</td>
+                    <td class="mono cell-strong">40–100 Mb/s (souvent 50–70)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Codec vidéo</th>
+                    <td>H.264/AVC ou HEVC</td>
+                    <td>HEVC / AV1</td>
+                    <td class="cell-strong">HEVC Main 10 (tel que sur le disque)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Couleur</th>
+                    <td>8 bits SDR</td>
+                    <td>10 bits HDR10 / Dolby Vision (profil 5/8)</td>
+                    <td class="cell-strong">10 bits HDR10 / Dolby Vision (profil 7/8)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Audio</th>
+                    <td>Dolby Digital Plus 5.1</td>
+                    <td>Dolby Digital Plus Atmos (avec perte)</td>
+                    <td class="cell-strong">Dolby TrueHD Atmos (sans perte)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Débit audio</th>
+                    <td class="mono">384–640 kb/s</td>
+                    <td class="mono">768 kb/s</td>
+                    <td class="mono cell-strong">3–8 Mb/s</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Recompression</th>
+                    <td>oui, par la plateforme</td>
+                    <td>oui, par la plateforme</td>
+                    <td class="cell-strong">aucune</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Musique + livres audio panel -->
+          <div class="tabpanel" id="panel-audio" role="tabpanel" aria-labelledby="tab-audio" tabindex="0">
+            <figure class="bitrate" aria-label="Débit audio comparé, en kb/s">
+              <p class="visually-hidden">Débit audio : streaming 320 kb/s ; CD FLAC 900 kb/s ; FLAC haute résolution 3000 kb/s.</p>
+              <div class="bitrate-row">
+                <div class="bitrate-label"><span>Streaming AAC/Ogg</span></div>
+                <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--cool" style="--v: 320; --max: 3500; --i: 0"></span></div>
+                <div class="bitrate-value mono">320 kb/s</div>
+              </div>
+              <div class="bitrate-row">
+                <div class="bitrate-label"><span>CD en FLAC 16 bits / 44,1 kHz</span></div>
+                <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--lamp" style="--v: 900; --max: 3500; --i: 1"></span></div>
+                <div class="bitrate-value mono">≈ 900 kb/s</div>
+              </div>
+              <div class="bitrate-row">
+                <div class="bitrate-label"><span>FLAC 24 bits / 96 kHz</span></div>
+                <div class="bitrate-track"><span class="bitrate-fill bitrate-fill--lamp" style="--v: 3000; --max: 3500; --i: 2"></span></div>
+                <div class="bitrate-value mono">≈ 3 000 kb/s</div>
+              </div>
+              <figcaption class="bitrate-caption">Valeurs indicatives ; le débit réel varie selon le titre, l'encodage et la plateforme.</figcaption>
+            </figure>
+
+            <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-music">
+              <table class="data">
+                <caption id="cap-music">Musique — compression avec et sans perte</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Caractéristique</th>
+                    <th scope="col" class="is-cool">Streaming AAC/Ogg (typ.)</th>
+                    <th scope="col" class="is-lamp">CD en FLAC 16 bits / 44,1 kHz</th>
+                    <th scope="col" class="is-lamp">FLAC 24 bits / 96 kHz</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Débit</th>
+                    <td class="mono">256–320 kb/s</td>
+                    <td class="mono">≈ 700–1 000 kb/s (PCM 1 411 kb/s)</td>
+                    <td class="mono cell-strong">≈ 2 500–3 500 kb/s</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Compression</th>
+                    <td>avec perte</td>
+                    <td>sans perte</td>
+                    <td class="cell-strong">sans perte</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Plage dynamique</th>
+                    <td>≈ 96 dB (selon source)</td>
+                    <td>96 dB</td>
+                    <td class="cell-strong">144 dB théoriques</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-audiobook">
+              <table class="data">
+                <caption id="cap-audiobook">Livres audio — chapitres, reprise et poids</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Caractéristique</th>
+                    <th scope="col" class="is-cool">MP3 64 kb/s mono (typ.)</th>
+                    <th scope="col" class="is-lamp">M4B AAC 128 kb/s</th>
+                    <th scope="col" class="is-lamp">M4B ALAC (sans perte)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Chapitres</th>
+                    <td>non</td>
+                    <td>oui</td>
+                    <td class="cell-strong">oui</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Reprise de lecture</th>
+                    <td>selon le lecteur</td>
+                    <td>oui</td>
+                    <td class="cell-strong">oui</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Taille pour 10 h</th>
+                    <td class="mono">≈ 280 Mo</td>
+                    <td class="mono">≈ 560 Mo</td>
+                    <td class="mono cell-strong">≈ 2–3 Go</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Lecture panel -->
+          <div class="tabpanel" id="panel-lecture" role="tabpanel" aria-labelledby="tab-lecture" tabindex="0">
+            <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-lecture">
+              <table class="data">
+                <caption id="cap-lecture">Lecture — formats et rendu</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Format</th>
+                    <th scope="col">Caractéristiques</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row" class="cell-strong">EPUB</th>
+                    <td>Texte recomposable, police et taille réglables, 1–5 Mo, lecteur web Jellyfin.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="cell-strong">PDF</th>
+                    <td>Mise en page figée, adaptée aux beaux-livres et aux documents.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="cell-strong">CBZ / CBR</th>
+                    <td>Archive des images d'origine PNG/JPEG sans recompression, 50–300 Mo par volume, lecture page à page ou double page.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="is-cool">Images web recompressées</th>
+                    <td>JPEG/WebP à qualité réduite, 10–40 Mo, artefacts sur trames et aplats.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Spec sheet ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ce que comprend votre instance</h2>
+          <p>Une instance Jellyfin dédiée, isolée, livrée vide. Les mêmes fonctions pour toutes les durées.</p>
+        </div>
+        <dl class="spec-sheet">
+          <div>
+            <dt>Flux simultanés</dt>
+            <dd><span class="mono">5</span> flux</dd>
+          </div>
+          <div>
+            <dt>Transcodage</dt>
+            <dd><span class="mono">2</span> transcodages HD simultanés, accélérés par GPU (pool partagé haute performance)</dd>
+          </div>
+          <div>
+            <dt>Profils</dt>
+            <dd><span class="mono">5</span> profils utilisateurs configurables</dd>
+          </div>
+          <div>
+            <dt>Qualité vidéo</dt>
+            <dd>Direct Play 4K natif, HDR10 et Dolby Vision</dd>
+          </div>
+          <div>
+            <dt>Audio</dt>
+            <dd>Passthrough sans perte, Dolby TrueHD Atmos (selon appareil compatible)</dd>
+          </div>
+          <div>
+            <dt>Hors-ligne</dt>
+            <dd>Synchronisation hors-ligne — téléchargements dans les applications</dd>
+          </div>
+          <div>
+            <dt>Gestionnaire de demandes</dt>
+            <dd>Les profils du foyer suggèrent des ajouts, le propriétaire gère la liste</dd>
+          </div>
+          <div>
+            <dt>Médias pris en charge</dt>
+            <dd>Vidéo (films, séries), audio (musique, livres audio), lecture (ebooks, mangas, comics) — formats <span class="mono">EPUB</span>, <span class="mono">PDF</span>, <span class="mono">CBZ/CBR</span>, <span class="mono">M4B</span>, <span class="mono">MP3</span>, <span class="mono">FLAC</span>, <span class="mono">ALAC</span></dd>
+          </div>
+          <div>
+            <dt>Stockage</dt>
+            <dd><span class="mono">[X To]</span> — usage raisonnable, à définir</dd>
+          </div>
+          <div>
+            <dt>Import</dt>
+            <dd>Navigateur, <span class="mono">SFTP</span>, <span class="mono">rclone</span> / <span class="mono">WebDAV</span></dd>
+          </div>
+          <div>
+            <dt>Adresse</dt>
+            <dd>Sous-domaine dédié <span class="mono">&lt;nom&gt;.lanterne.example</span> + CDN inclus</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== Devices ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="two-col">
+          <div class="section-head" style="margin-bottom: 0;">
+            <h2>Sur tous vos écrans</h2>
+            <p>Votre instance se lit dans les applications Jellyfin, sans configuration réseau de votre côté.</p>
+          </div>
+          <div class="prose">
+            <h3>Applications et navigateurs</h3>
+            <ul>
+              <li>Interface web Jellyfin, dans n'importe quel navigateur récent</li>
+              <li>Applications mobiles Jellyfin (iOS, Android)</li>
+              <li>Clients Jellyfin natifs sur ordinateur</li>
+            </ul>
+            <h3>Télévisions</h3>
+            <ul>
+              <li>Android TV, Google TV et Fire TV</li>
+              <li>Apple TV et Roku</li>
+              <li>LG webOS</li>
+              <li>Samsung Tizen : via une clé HDMI externe (l'application Tizen n'est pas officiellement disponible)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Steps ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Mise en service en 3 étapes</h2>
+          <p>De l'achat à la lecture, sans serveur à monter ni port à ouvrir.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Choisir la durée et payer</h3>
+            <p>Un essai de 24 h ou une formule de 1, 3 ou 12 mois. Le paiement est traité par notre prestataire.</p>
+          </li>
+          <li>
+            <h3>Instance provisionnée sur votre sous-domaine en ~1 min</h3>
+            <p>Votre serveur Jellyfin privé apparaît sur <span class="mono">&lt;nom&gt;.lanterne.example</span>, certificat et CDN compris.</p>
+          </li>
+          <li>
+            <h3>Déposer vos fichiers et créer jusqu'à 5 profils</h3>
+            <p>Import par navigateur, SFTP ou rclone / WebDAV. Chaque profil du foyer garde ses reprises de lecture.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== Your files ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="two-col two-col--wide">
+          <div class="section-head" style="margin-bottom: 0;">
+            <h2>Vos fichiers restent les vôtres</h2>
+          </div>
+          <div class="prose">
+            <p>Chaque instance est privée et isolée : personne d'autre n'a accès à vos fichiers. Elle est livrée vide, sans catalogue fourni.</p>
+            <p>Vous êtes seul responsable des contenus que vous hébergez. Concrètement : vos créations, les sauvegardes de vos propres supports, vos achats sans DRM et les œuvres libres de droits.</p>
+            <p>Lanterne ne fournit aucun contenu et ne vend que l'hébergement. Les règles d'usage sont détaillées dans les <a href="legal.html#cgu">conditions générales d'utilisation</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Pricing overview ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Quatre durées, une même instance</h2>
+          <p>Toutes les formules comprennent les mêmes fonctions. Seule la durée change.</p>
+        </div>
+        <div class="plan-grid">
+          <a class="plan-card" href="pricing.html?plan=trial">
+            <span class="plan-card-name">Essai 24 h</span>
+            <span class="plan-card-price mono">1 $</span>
+            <span class="plan-card-note">Tester la qualité sur votre fichier</span>
+          </a>
+          <a class="plan-card" href="pricing.html?plan=1m">
+            <span class="plan-card-name">1 mois</span>
+            <span class="plan-card-price mono">20 $</span>
+            <span class="plan-card-note">Essai ponctuel, un projet</span>
+          </a>
+          <a class="plan-card" href="pricing.html?plan=3m">
+            <span class="plan-card-name">3 mois</span>
+            <span class="plan-card-price mono">50 $</span>
+            <span class="plan-card-note">16,67 $/mois · −17 %</span>
+          </a>
+          <a class="plan-card" href="pricing.html?plan=12m">
+            <span class="plan-card-name">12 mois</span>
+            <span class="plan-card-price mono">150 $</span>
+            <span class="plan-card-note">12,50 $/mois · −37,5 %</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Questions fréquentes</h2>
+        </div>
+        <div class="faq">
+          <details class="faq-item">
+            <summary>Qu'est-ce que le Direct Play ?</summary>
+            <div class="faq-body">
+              <p>Le Direct Play envoie votre fichier tel quel à l'appareil, sans réencodage. Image, colorimétrie et audio restent identiques à votre master — c'est la situation idéale quand le lecteur est compatible avec le format.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Puis-je héberger n'importe quel film ?</summary>
+            <div class="faq-body">
+              <p>Vous ne devez héberger que des contenus dont vous détenez les droits ou qui sont libres de droits : vos créations, sauvegardes de vos propres supports, achats sans DRM, œuvres du domaine public. Lanterne ne fournit aucun contenu et peut suspendre une instance en cas de signalement.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Que se passe-t-il après l'essai de 24 h ?</summary>
+            <div class="faq-body">
+              <p>L'essai ne se renouvelle pas automatiquement dans cette maquette. Vous pouvez souscrire une formule de 1, 3 ou 12 mois pour prolonger l'instance, ou la laisser expirer.</p>
+            </div>
+          </details>
+        </div>
+        <p class="mt-2"><a class="link-arrow" href="faq.html">Toutes les questions techniques
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></p>
+      </div>
+    </section>
+
+    <!-- ===================== Closing CTA ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Prêt à lire vos fichiers tels qu'ils sont ?</h2>
+          <p>Essai de 24 h pour 1 $. Votre instance est prête en environ une minute, sur son propre sous-domaine.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="pricing.html?plan=trial">Essayer 24 h pour 1 $</a>
+            <a class="btn btn-secondary" href="pricing.html">Voir les tarifs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-word">Lanterne</span>
+          </a>
+          <p>Hébergement Jellyfin privé. Votre bibliothèque, vos fichiers, votre instance.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Navigation</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pricing.html">Tarifs</a></li>
+            <li><a href="index.html#qualite">Qualité</a></li>
+            <li><a href="lecture.html">Livres &amp; audio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Légal</h2>
+          <ul>
+            <li><a href="legal.html#mentions">Mentions légales</a></li>
+            <li><a href="legal.html#cgu">CGU</a></li>
+            <li><a href="legal.html#remboursement">Remboursement</a></li>
+            <li><a href="legal.html#confidentialite">Confidentialité</a></li>
+            <li><a href="mailto:abuse@lanterne.example">abuse@lanterne.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Maquette fonctionnelle — textes juridiques et données d'infrastructure à personnaliser et faire valider.</span>
+        <span>© <span data-year>2026</span> Lanterne</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

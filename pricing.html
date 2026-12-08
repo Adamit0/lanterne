@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarifs — Lanterne</title>
+  <meta name="description" content="Les tarifs Lanterne : une seule instance Jellyfin privée, les mêmes fonctions pour toutes les durées. Essai 24 h à 1 $, ou formules de 1, 3 et 12 mois.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-word">Lanterne</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pricing.html" aria-current="page">Tarifs</a></li>
+          <li><a href="index.html#qualite">Qualité</a></li>
+          <li><a href="lecture.html">Livres &amp; audio</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="pricing.html?plan=trial">Essai 24 h — 1 $</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ===================== Page head ===================== -->
+    <section class="section page-head">
+      <div class="container">
+        <h1>Tarifs</h1>
+        <p class="pricing-intro">Une seule instance, privée et isolée, avec toutes les fonctions quel que soit le plan. Seule la durée change.</p>
+      </div>
+    </section>
+
+    <!-- ===================== Selector + summary ===================== -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="pricing-layout">
+
+          <div class="stack">
+            <fieldset class="plan-selector" data-plan-selector>
+              <legend>Durée de l'instance</legend>
+              <div class="segmented">
+                <label>
+                  <input type="radio" name="plan" value="trial">
+                  <span>Essai 24 h<small>1 $</small></span>
+                </label>
+                <label>
+                  <input type="radio" name="plan" value="1m" checked>
+                  <span>1 mois<small>20 $</small></span>
+                </label>
+                <label>
+                  <input type="radio" name="plan" value="3m">
+                  <span>3 mois<small>50 $</small></span>
+                </label>
+                <label>
+                  <input type="radio" name="plan" value="12m">
+                  <span>12 mois<small>150 $</small></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="prose">
+              <p>Toutes les formules comprennent <strong>5 flux simultanés</strong>, <strong>2 transcodages GPU HD</strong>, <strong>5 profils</strong>, le Direct Play 4K avec Dolby Vision et HDR10, l'audio sans perte Dolby TrueHD Atmos, la synchronisation hors-ligne et un sous-domaine dédié avec CDN.</p>
+              <p>Le stockage est indiqué <span class="mono">[X To]</span> — usage raisonnable, à définir.</p>
+            </div>
+          </div>
+
+          <div class="order-summary" aria-live="polite">
+            <div class="order-head">
+              <div>
+                <span class="order-badge" data-order-badge hidden></span>
+                <p class="order-plan-name" data-order-name>1 mois</p>
+              </div>
+              <p class="order-price" data-order-price>20 $</p>
+            </div>
+            <hr class="order-hr">
+            <div class="order-line">
+              <span>Équivalent mensuel</span>
+              <strong data-order-monthly>20,00 $/mois</strong>
+            </div>
+            <div class="order-line">
+              <span>Économie vs mensuel</span>
+              <strong data-order-savings>—</strong>
+            </div>
+            <hr class="order-hr">
+            <ul class="order-features">
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4 10-10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Instance Jellyfin privée et isolée</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4 10-10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>5 flux simultanés · 2 transcodages GPU HD</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4 10-10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Jusqu'à 5 profils</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4 10-10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Stockage <span class="mono">[X To]</span> — usage raisonnable, à définir</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4 10-10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Sous-domaine dédié + CDN</li>
+            </ul>
+            <button class="btn btn-primary btn-block" type="button" data-checkout-trigger>Commander — 20 $</button>
+            <p class="order-renew">Sans renouvellement automatique dans cette maquette — à définir.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Comparison table ===================== -->
+    <section class="section compare-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Comparer les durées</h2>
+          <p>Prix en dollars US. L'équivalent mensuel et l'économie sont calculés par rapport à la formule 1 mois.</p>
+        </div>
+        <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-plans">
+          <table class="data">
+            <caption id="cap-plans">Les quatre durées Lanterne</caption>
+            <thead>
+              <tr>
+                <th scope="col">Durée</th>
+                <th scope="col">Prix</th>
+                <th scope="col">Équivalent mensuel</th>
+                <th scope="col">Économie</th>
+                <th scope="col">Idéal pour</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="cell-strong">Essai 24 h</th>
+                <td class="mono">1 $</td>
+                <td class="mono">—</td>
+                <td>—</td>
+                <td>Tester la qualité sur son propre fichier</td>
+              </tr>
+              <tr>
+                <th scope="row" class="cell-strong">1 mois</th>
+                <td class="mono">20 $</td>
+                <td class="mono">20,00 $/mois</td>
+                <td>—</td>
+                <td>Essai ponctuel, un projet</td>
+              </tr>
+              <tr>
+                <th scope="row" class="cell-strong">3 mois</th>
+                <td class="mono">50 $</td>
+                <td class="mono">16,67 $/mois</td>
+                <td class="cell-strong">−17 %</td>
+                <td>Usage régulier sur un trimestre</td>
+              </tr>
+              <tr>
+                <th scope="row" class="cell-strong">12 mois</th>
+                <td class="mono">150 $</td>
+                <td class="mono">12,50 $/mois</td>
+                <td class="cell-strong">−37,5 %</td>
+                <td>Bibliothèque permanente, meilleure valeur</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="refund-note">
+          <strong>Remboursement</strong>
+          <p>L'essai n'est pas remboursable une fois l'instance provisionnée. Les autres formules peuvent donner lieu à un remboursement au prorata en cas d'indisponibilité prolongée. Voir le <a href="legal.html#remboursement">détail des conditions de remboursement</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Pricing FAQ ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Questions sur les tarifs</h2>
+        </div>
+        <div class="faq">
+          <details class="faq-item">
+            <summary>Les fonctions diffèrent-elles selon la durée ?</summary>
+            <div class="faq-body">
+              <p>Non. Chaque formule donne une instance Jellyfin privée avec les mêmes capacités : 5 flux simultanés, 2 transcodages GPU HD, 5 profils, Direct Play 4K, audio sans perte et synchronisation hors-ligne. Seule la durée change.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>L'abonnement se renouvelle-t-il automatiquement ?</summary>
+            <div class="faq-body">
+              <p>Dans cette maquette, aucun renouvellement automatique n'est mis en place — le comportement réel reste à définir. L'essai de 24 h ne se transforme pas automatiquement en formule payante.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Comment se passe le paiement ?</summary>
+            <div class="faq-body">
+              <p>Le paiement est simulé dans cette démonstration : aucune carte n'est demandée et aucune somme n'est prélevée. La version réelle redirigerait vers Stripe Checkout, avec les prix gérés côté serveur.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Que se passe-t-il à la fin de la durée choisie ?</summary>
+            <div class="faq-body">
+              <p>L'instance reste accessible jusqu'au terme de la période achetée. Vous pouvez souscrire une nouvelle durée pour la prolonger. La conservation puis la suppression des données à l'issue de la période restent à définir et seront précisées dans les conditions.</p>
+            </div>
+          </details>
+        </div>
+        <p class="mt-2"><a class="link-arrow" href="faq.html">Toutes les questions techniques
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></p>
+      </div>
+    </section>
+
+    <!-- ===================== Closing CTA ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Commencez par l'essai de 24 h.</h2>
+          <p>Pour 1 $, testez la lecture en Direct Play de vos propres fichiers sur votre instance.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="pricing.html?plan=trial">Essayer 24 h pour 1 $</a>
+            <a class="btn btn-secondary" href="contact.html">Poser une question</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== Checkout dialog ===================== -->
+  <dialog class="dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <h2 id="checkout-title">Commande</h2>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Fermer">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body">
+
+        <!-- Step 1: order details + validation -->
+        <div class="checkout-step" data-step="1">
+          <form id="checkout-form" class="form-grid" novalidate>
+            <div class="field">
+              <label for="ck-email">Adresse e-mail</label>
+              <input class="input" id="ck-email" name="email" type="email" required autocomplete="email" data-validate="email" aria-describedby="ck-email-error">
+              <p class="field-error" id="ck-email-error" data-error-for="email">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>Indiquez une adresse e-mail valide.</span>
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="ck-subdomain">Sous-domaine</label>
+              <input class="input" id="ck-subdomain" name="subdomain" type="text" required pattern="[a-z0-9](?:[a-z0-9-]{1,28}[a-z0-9])" autocomplete="off" spellcheck="false" data-validate="subdomain" aria-describedby="ck-subdomain-hint ck-subdomain-error">
+              <p class="hint" id="ck-subdomain-hint">3 à 30 caractères : lettres minuscules, chiffres et tirets, sans tiret au début ni à la fin.</p>
+              <p class="subdomain-preview" data-subdomain-preview><span class="placeholder">&lt;nom&gt;.lanterne.example</span></p>
+              <p class="field-error" id="ck-subdomain-error" data-error-for="subdomain">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>3 à 30 caractères : lettres minuscules, chiffres et tirets, sans tiret au début ni à la fin.</span>
+              </p>
+            </div>
+
+            <div class="order-recap">
+              <div class="order-line"><span>Formule</span><strong data-recap-name>1 mois</strong></div>
+              <div class="order-line"><span>Total</span><strong data-recap-price>20 $</strong></div>
+            </div>
+
+            <div class="payment-zone">
+              <span class="badge mono">Stripe Checkout</span>
+              <h3>Zone de paiement — intégration Stripe Checkout</h3>
+              <p>Dans la version réelle, la validation de cette commande vous redirigerait vers Stripe Checkout pour saisir vos informations de paiement. Ici, aucune carte n'est demandée et aucun montant n'est prélevé.</p>
+            </div>
+
+            <div class="field">
+              <label class="checkbox">
+                <input type="checkbox" name="cgu" value="1" data-validate="cgu" aria-describedby="ck-cgu-error">
+                <span>J'accepte les <a href="legal.html#cgu" target="_blank" rel="noopener">conditions générales d'utilisation</a>.</span>
+              </label>
+              <p class="field-error" id="ck-cgu-error" data-error-for="cgu">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>Vous devez accepter les conditions générales d'utilisation.</span>
+              </p>
+            </div>
+
+            <div class="field">
+              <label class="checkbox">
+                <input type="checkbox" name="rights" value="1" data-validate="rights" aria-describedby="ck-rights-error">
+                <span>Je n'hébergerai que des contenus dont je détiens les droits ou qui sont libres de droits.</span>
+              </label>
+              <p class="field-error" id="ck-rights-error" data-error-for="rights">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>Vous devez confirmer détenir les droits sur les contenus hébergés.</span>
+              </p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary btn-block" type="submit" data-pay-button>Payer 20 $</button>
+              <button class="btn btn-secondary btn-block" type="button" data-close-dialog>Fermer</button>
+              <p class="field-error" data-checkout-error role="alert"></p>
+              <p class="dialog-note">Prix en dollars US. Paiement simulé pour cette maquette.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Step 2: simulated provisioning + success -->
+        <div class="checkout-step" data-step="2" hidden>
+          <ul class="provision" data-provision>
+            <li>
+              <span class="provision-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Paiement confirmé</span>
+            </li>
+            <li>
+              <span class="provision-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Création de l'instance</span>
+            </li>
+            <li>
+              <span class="provision-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Certificat et CDN</span>
+            </li>
+          </ul>
+
+          <div class="success-panel" data-success hidden>
+            <h3>Votre instance est prête</h3>
+            <p class="dialog-note">Conservez cette adresse : c'est votre serveur Jellyfin privé.</p>
+            <p class="instance-url" data-instance-url>https://<span>exemple</span>.lanterne.example</p>
+            <button class="btn btn-primary" type="button" data-close-dialog>Fermer</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Lanterne, accueil">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="11" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M19 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-word">Lanterne</span>
+          </a>
+          <p>Hébergement Jellyfin privé. Votre bibliothèque, vos fichiers, votre instance.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Navigation</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pricing.html">Tarifs</a></li>
+            <li><a href="index.html#qualite">Qualité</a></li>
+            <li><a href="lecture.html">Livres &amp; audio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Légal</h2>
+          <ul>
+            <li><a href="legal.html#mentions">Mentions légales</a></li>
+            <li><a href="legal.html#cgu">CGU</a></li>
+            <li><a href="legal.html#remboursement">Remboursement</a></li>
+            <li><a href="legal.html#confidentialite">Confidentialité</a></li>
+            <li><a href="mailto:abuse@lanterne.example">abuse@lanterne.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Maquette fonctionnelle — textes juridiques et données d'infrastructure à personnaliser et faire valider.</span>
+        <span>© <span data-year>2026</span> Lanterne</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
