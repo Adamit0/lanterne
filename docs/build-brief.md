@@ -1,5 +1,7 @@
 # Build brief — Lanterne (contrat de design + contenu)
 
+> **Mise à jour 2026-12-08 :** la section « Visual world » (« chaîne du signal ») est remplacée par l'univers « Soirée de première » (nuit prune, or de marquise, couleurs bonbon, animations à ressort) défini dans `styles.css`. Les données produit et les tableaux restent valables.
+
 Read PRODUCT.md first. All copy in French. Static site: HTML5, one `styles.css`, one `app.js`, no framework, no build, no external CDN (fonts are self-hosted in `assets/fonts/`). Mobile-first, WCAG AA, keyboard-complete.
 
 ## Product truth (never contradict)
