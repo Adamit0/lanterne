@@ -777,7 +777,7 @@ body {
   border-color: var(--lamp);
 }
 .tile-kicker {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--text-2);
@@ -815,7 +815,7 @@ body {
   display: inline-flex;
   align-items: center;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.03em;
   color: var(--text-2);
   border: 1px solid var(--line);
